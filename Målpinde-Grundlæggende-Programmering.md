@@ -11,4 +11,9 @@
 11. Lærlingen kan vælge hensigtsmæssige datatyper til variabler og metoder.
 12. Lærlingen kan erklære og oprette metoder i et objekt og uden returværdi og parametre, samt gøre brug af disse.
 
+Vi gik helt tilbage til grøn stue og snakkede om hvad der ligesom er byggestenene, hvad de forskellige udtryk betyder og hvordan man bruger dem korrekt.
+Vi fik en masse læring i form af mange små code-alongs og små opgaver som blev til noget større til sidst.
+Jeg lærte rigtig meget fra det her fag om alt muligt. Vidste du godt at arrays er lister men ikke rigtigt men det er de?
+
+
 
