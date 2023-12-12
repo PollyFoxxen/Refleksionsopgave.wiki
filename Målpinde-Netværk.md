@@ -12,3 +12,6 @@
 12. Eleven kan konfigurere DHCP server på en router.
 13. Eleven kan konfigurere og anvende standard Access-lister (ACL) i forbindelse med Network Address Translation (NAT) og simpel IP trafikregulering.
 14. Eleven kan implementere NAT på en router.
+
+Vi havde ikke almindelig netværk, vi valgte at lave noget mere grundlæggende prog.
+Jeg kan ikke udtale mig super skarpt om netværk men jeg ved dog lidt.
